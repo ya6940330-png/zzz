@@ -1,0 +1,41 @@
+body{
+    background-color: #1A2948;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+}
+.Welcome img{
+    width: 200px;
+    height: 200px;
+    margin-left: 50px;
+    margin-bottom: 100px;
+}
+.Welcome p{
+    color: white;
+    font-weight: 900;
+    font-size: 30px;
+    margin-top: -70px;
+}
+.Welcome button{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border-radius:20px ;
+    margin-bottom: 20px;
+}
+.Login{
+    background-color: #1b52c2;
+    width: 300px;
+    height: 30px;
+}
+.Register{
+    background-color: #1b52c2;
+    width: 300px;
+    height: 30px;
+}
+button a{
+    color: white;
+    text-decoration:none ;
+    font-weight: 900;
+}
